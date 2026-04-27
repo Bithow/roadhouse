@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Roadhouse Lounge & Grill | Modern Restaurant</title>
+  <!-- CSS & JS external files -->
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP (always visible) -->
+<a href="#" id="floatWhatsappLink" class="whatsapp-float" target="_blank" rel="noopener">
+  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 1.5c4.62 0 8.41 3.79 8.41 8.41s-3.79 8.41-8.41 8.41c-1.52 0-2.99-.41-4.28-1.18l-.31-.18-3.16.84.84-3.13-.2-.33a7.92 7.92 0 0 1-1.2-4.22c0-4.62 3.79-8.41 8.41-8.41zM8.17 7.27c-.18-.01-.36-.02-.52.02-.24.04-.5.2-.68.45-.39.55-.96 1.36-.96 2.61 0 1.25.73 2.46 1.11 2.94.37.48 1.85 2.88 4.5 3.94.62.25 1.12.4 1.51.52.63.2 1.21.17 1.67.1.51-.07 1.57-.64 1.79-1.26.22-.62.22-1.15.15-1.26-.07-.11-.26-.18-.54-.31-.28-.13-1.65-.81-1.91-.9-.26-.09-.45-.14-.64.14-.19.28-.73.9-.9 1.09-.17.19-.34.21-.62.07-.28-.13-1.19-.44-2.27-1.4-.84-.75-1.41-1.68-1.57-1.96-.16-.28-.02-.43.12-.57.13-.13.28-.34.42-.51.14-.17.19-.29.28-.48.09-.19.05-.36-.02-.5-.07-.14-.64-1.54-.88-2.11-.23-.56-.47-.48-.64-.49z"/>
+  </svg>
+</a>
+<main>
+
+<!-- Hero Section - Modern, Clean Design -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="hero-tagline">PREMIUM DINING</div>
+    <h1>ROADHOUSE LOUNGE & GRILL <span class="flame"></span></h1>
+    <p class="hero-description">Order Delicious Meals in Seconds • Book Your Table Instantly via WhatsApp</p>
+    <div class="cta-group">
+      <a href="#" class="btn-primary" id="heroWhatsappBtn">
+        <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z" fill="currentColor"/>
+          <path d="M8.17 7.27c-.18-.01-.36-.02-.52.02-.24.04-.5.2-.68.45-.39.55-.96 1.36-.96 2.61 0 1.25.73 2.46 1.11 2.94.37.48 1.85 2.88 4.5 3.94.62.25 1.12.4 1.51.52.63.2 1.21.17 1.67.1.51-.07 1.57-.64 1.79-1.26.22-.62.22-1.15.15-1.26-.07-.11-.26-.18-.54-.31-.28-.13-1.65-.81-1.91-.9-.26-.09-.45-.14-.64.14-.19.28-.73.9-.9 1.09-.17.19-.34.21-.62.07-.28-.13-1.19-.44-2.27-1.4-.84-.75-1.41-1.68-1.57-1.96-.16-.28-.02-.43.12-.57.13-.13.28-.34.42-.51.14-.17.19-.29.28-.48.09-.19.05-.36-.02-.5-.07-.14-.64-1.54-.88-2.11-.23-.56-.47-.48-.64-.49z" fill="white"/>
+        </svg>
+        Order on WhatsApp
+      </a>
+      <a href="#menu" class="btn-outline">
+        <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+          <rect x="8" y="4" width="4" height="16" rx="1"/>
+        </svg>
+        View Menu
+      </a>
+      <a href="#reservation" class="btn-outline">
+        <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/>
+          <line x1="8" y1="2" x2="8" y2="6"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+        </svg>
+        Reserve a Table
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-number">500+</span>
+        <span class="stat-label">Daily Orders</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">4.9 ★</span>
+        <span class="stat-label">Rating</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">15min</span>
+        <span class="stat-label">Avg Delivery</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- menu.html -->
+<!-- Digital Menu Section - Modern & Clean -->
+<section id="menu" class="menu-section">
+  <div class="container">
+    <div class="menu-header">
+      <span class="menu-subtitle">FRESH • TASTY • DELICIOUS</span>
+      <h2 class="menu-title">🔥 Our Signature Menu</h2>
+      <p class="menu-description">Crafted with passion, served with love. Explore our handpicked dishes.</p>
+    </div>
+    
+    <!-- Category Tabs (optional, for filtering) -->
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-category="all">All</button>
+      <button class="tab-btn" data-category="starters">Starters</button>
+      <button class="tab-btn" data-category="mains">Main Dishes</button>
+      <button class="tab-btn" data-category="drinks">Drinks</button>
+      <button class="tab-btn" data-category="desserts">Desserts</button>
+    </div>
+    
+    <!-- Menu Items Container - Add your food items directly here -->
+    <div id="menuContainer" class="menu-grid">
+      <!-- STARTERS -->
+      <div class="menu-card" data-category="starters">
+        <div class="menu-card-image">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=400&auto=format" alt="Crispy Calamari">
+          <span class="menu-badge">Popular</span>
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-card-header">
+            <h3 class="menu-item-name">Crispy Calamari</h3>
+            <span class="menu-item-price">$9.99</span>
+          </div>
+          <p class="menu-item-desc">Lightly fried calamari served with garlic aioli and lemon zest</p>
+          <button class="whatsapp-order-btn" data-item="Crispy Calamari">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order from Rendezvous
+          </button>
+        </div>
+      </div>
+      
+      <div class="menu-card" data-category="starters">
+        <div class="menu-card-image">
+          <img src="Supreme Garlic Bread_ Crunchy, Buttery Upgrade (2).jpg" alt="Garlic Bread Supreme">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-card-header">
+            <h3 class="menu-item-name">Garlic Bread Supreme</h3>
+            <span class="menu-item-price">$5.49</span>
+          </div>
+          <p class="menu-item-desc">Toasted baguette with garlic butter, mozzarella, and herbs</p>
+          <button class="whatsapp-order-btn" data-item="Garlic Bread Supreme">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+             Order from Rendezvous
+          </button>
+        </div>
+      </div>
+      
+      <!-- MAIN DISHES -->
+      <div class="menu-card" data-category="mains">
+        <div class="menu-card-image">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&auto=format" alt="Grilled Ribeye Steak">
+          <span class="menu-badge best">Chef's Choice</span>
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-card-header">
+            <h3 class="menu-item-name">Grilled Ribeye Steak</h3>
+            <span class="menu-item-price">$28.90</span>
+          </div>
+          <p class="menu-item-desc">Grass-fed ribeye with garlic mashed potatoes and seasonal vegetables</p>
+          <button class="whatsapp-order-btn" data-item="Grilled Ribeye Steak">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order from Rendezvous
+          </button>
+        </div>
+      </div>
+      
+      <div class="menu-card" data-category="mains">
+        <div class="menu-card-image">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&auto=format" alt="Truffle Mushroom Pasta">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-card-header">
+            <h3 class="menu-item-name">Truffle Mushroom Pasta</h3>
+            <span class="menu-item-price">$18.50</span>
+          </div>
+          <p class="menu-item-desc">Fettuccine with wild mushrooms, truffle oil, and parmesan cream</p>
+          <button class="whatsapp-order-btn" data-item="Truffle Mushroom Pasta">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order from Rendezvous
+          </button>
+        </div>
+      </div>
+      
+      <!-- DRINKS -->
+      <div class="menu-card" data-category="drinks">
+        <div class="menu-card-image">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&auto=format" alt="Classic Mojito">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-card-header">
+            <h3 class="menu-item-name">Classic Mojito</h3>
+            <span class="menu-item-price">$8.90</span>
+          </div>
+          <p class="menu-item-desc">Fresh mint, lime, white rum, and soda water</p>
+          <button class="whatsapp-order-btn" data-item="Classic Mojito">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order today.
+          </button>
+        </div>
+      </div>
+      
+      <div class="menu-card" data-category="drinks">
+        <div class="menu-card-image">
+          <img src="Delicious Very Berry Kefir Smoothie for a Healthy Boost.jpg" alt="Berry Smoothie">
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-card-header">
+            <h3 class="menu-item-name">Berry Smoothie</h3>
+            <span class="menu-item-price">$6.50</span>
+          </div>
+          <p class="menu-item-desc">Mixed berries, banana, yogurt, and honey</p>
+          <button class="whatsapp-order-btn" data-item="Berry Smoothie">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order today.
+          </button>
+        </div>
+      </div>
+      
+      <!-- DESSERTS -->
+      <div class="menu-card" data-category="desserts">
+        <div class="menu-card-image">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&auto=format" alt="Chocolate Lava Cake">
+          <span class="menu-badge">Sweet Treat</span>
+        </div>
+        <div class="menu-card-content">
+          <div class="menu-card-header">
+            <h3 class="menu-item-name">Chocolate Lava Cake</h3>
+            <span class="menu-item-price">$7.50</span>
+          </div>
+          <p class="menu-item-desc">Warm chocolate cake with molten center, vanilla gelato</p>
+          <button class="whatsapp-order-btn" data-item="Chocolate Lava Cake">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order today.
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BEST SELLERS SECTION ========== -->
+<section id="bestsellers" class="bestsellers-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">CROWD FAVORITES</span>
+      <h2 class="section-title"> Bestsellers & Most Popular </h2>
+      <p class="section-subtitle">Our customers keep coming back for these signature dishes</p>
+    </div>
+    <div id="bestsellerGrid" class="bestseller-grid">
+      <!-- Add/Edit your bestseller items directly here -->
+      <div class="bestseller-card">
+        <div class="bestseller-image">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&auto=format" alt="Spicy Chicken Burger">
+          <span class="popular-badge"> #1 Best Seller</span>
+        </div>
+        <div class="bestseller-content">
+          <h3 class="bestseller-name">Spicy Chicken Burger</h3>
+          <div class="bestseller-price">$14.90</div>
+          <p class="bestseller-desc">Crispy chicken, jalapeños, chipotle aioli, fresh lettuce</p>
+          <button class="whatsapp-bestseller-btn" data-item="Spicy Chicken Burger">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order
+          </button>
+        </div>
+      </div>
+
+      <div class="bestseller-card">
+        <div class="bestseller-image">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&auto=format" alt="Lamb Kofta Bowl">
+          <span class="popular-badge"> Most Requested</span>
+        </div>
+        <div class="bestseller-content">
+          <h3 class="bestseller-name">Lamb Kofta Bowl</h3>
+          <div class="bestseller-price">$17.90</div>
+          <p class="bestseller-desc">Grilled lamb kofta, saffron rice, tzatziki, grilled veggies</p>
+          <button class="whatsapp-bestseller-btn" data-item="Lamb Kofta Bowl">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order
+          </button>
+        </div>
+      </div>
+
+      <div class="bestseller-card">
+        <div class="bestseller-image">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&auto=format" alt="Wood-Fired Margherita">
+          <span class="popular-badge"> Classic Hit</span>
+        </div>
+        <div class="bestseller-content">
+          <h3 class="bestseller-name">Wood-Fired Margherita</h3>
+          <div class="bestseller-price">$13.50</div>
+          <p class="bestseller-desc">San Marzano tomatoes, fresh mozzarella, basil, olive oil</p>
+          <button class="whatsapp-bestseller-btn" data-item="Wood-Fired Margherita">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
+            Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TRUST & SOCIAL PROOF + REVIEWS ========== -->
+<section class="reviews-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">TESTIMONIALS</span>
+      <h2 class="section-title"> Trusted by Food Lovers</h2>
+      <p class="section-subtitle">What our happy customers are saying about us</p>
+    </div>
+    <div class="review-grid" id="reviewGrid">
+      <!-- Add/Edit reviews directly here -->
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Best pasta in town! The WhatsApp ordering is super fast and the food arrived hot. Highly recommend!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">SM</div>
+          <div class="reviewer-info">
+            <strong>Deng Abraham</strong>
+            <span>Verified Buyer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Table reservation via WhatsApp saved my date night. Genius system and the staff was so welcoming!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">JL</div>
+          <div class="reviewer-info">
+            <strong>James G.</strong>
+            <span>Regular Customer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p class="review-text">"The grilled steak was cooked perfectly. Quick response and great portions. Will return for sure!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">MC</div>
+          <div class="reviewer-info">
+            <strong>Paul Atem</strong>
+            <span>Food Enthusiast</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Loved the best sellers combo. Reliable, tasty, and the WhatsApp ordering made it so convenient!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">CR</div>
+          <div class="reviewer-info">
+            <strong>Ladu Emmanuel</strong>
+            <span>Top Reviewer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="trust-footer">
+      <span class="trust-badge"> 4.8 ★ Trusted by over 5,000+ locals • Serving since 2019</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== RESERVATION SYSTEM ========== -->
+<section id="reservation" class="reservation-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">BOOK YOUR SPOT</span>
+      <h2 class="section-title"> Reserve Your Table</h2>
+      <p class="section-subtitle">Secure your dining experience in just a few clicks</p>
+    </div>
+    <div class="reservation-wrapper">
+      <div class="reservation-image">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format" alt="Restaurant ambience">
+      </div>
+      <div class="reserve-form">
+        <form id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="resName" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="resPhone" placeholder="Phone Number" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="date" id="resDate" required>
+            </div>
+            <div class="form-group">
+              <input type="time" id="resTime" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <select id="resGuests">
+              <option value="1">1 guest</option>
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4" selected>4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6">6+ guests</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="resSpecial" placeholder="Special requests (optional)"></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full"> Confirm via WhatsApp</button>
+        </form>
+        <p class="form-footnote">We'll redirect you to WhatsApp to finalize your booking instantly. No hidden fees.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Food Gallery Section - Modern & Clean -->
+<section class="gallery-section">
+  <div class="container">
+    <div class="gallery-header">
+      <span class="gallery-tag">VISUAL DELIGHT</span>
+      <h2 class="gallery-title"> Flavor Gallery</h2>
+      <p class="gallery-subtitle">A glimpse into our culinary creations and restaurant atmosphere</p>
+    </div>
+    
+    <div class="gallery-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="mains">Main Dishes</button>
+      <button class="filter-btn" data-filter="drinks">Drinks & Desserts</button>
+      <button class="filter-btn" data-filter="ambience">Ambience</button>
+    </div>
+    
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Each gallery item: replace src, alt, and data-category -->
+      
+      <div class="gallery-item" data-category="starters">
+        <div class="gallery-image-wrapper">
+          <img src="Delicious Very Berry Kefir Smoothie for a Healthy Boost.jpg" alt="Crispy Calamari">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Crispy Calamari</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="starters">
+        <div class="gallery-image-wrapper">
+          <img src="🍔 Delicious Ham & Cheese Burger Recipe You’ll Crave.jpg" alt="Garlic Bread">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Classic Cheese Burger</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="mains">
+        <div class="gallery-image-wrapper">
+          <img src="drink 1.jpg" alt="Grilled Ribeye Steak">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Drink</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="mains">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600&auto=format" alt="Truffle Pasta">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Truffle Mushroom Pasta</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="mains">
+        <div class="gallery-image-wrapper">
+          <img src="wine.jpg" alt="Spicy Chicken Burger">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Drink</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="drinks">
+        <div class="gallery-image-wrapper">
+          <img src="National Pizza with the Works Day _ Everything But Anchovies! 🍕🎉.jpg" alt="Mojito">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Delicious Pizza</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="drinks">
+        <div class="gallery-image-wrapper">
+          <img src="Delicious Very Berry Kefir Smoothie for a Healthy Boost.jpg" alt="Berry Smoothie">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Berry Smoothie</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="drinks">
+        <div class="gallery-image-wrapper">
+          <img src="d2.jpg" alt="Chocolate Lava Cake">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Drink</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="ambience">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format" alt="Restaurant Interior">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Cozy Ambience</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="ambience">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&auto=format" alt="Dining Area">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Elegant Dining</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="mains">
+        <div class="gallery-image-wrapper">
+          <img src="d3.jpg" alt="Lamb Kofta Bowl">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Drink</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gallery-item" data-category="ambience">
+        <div class="gallery-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&auto=format" alt="Chef at Work">
+          <div class="gallery-overlay">
+            <span class="gallery-icon"></span>
+            <span class="gallery-label">Open Kitchen</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Lightbox Modal (for image preview) -->
+  <div id="galleryModal" class="gallery-modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modalImage">
+    <div class="modal-caption" id="modalCaption"></div>
+  </div>
+</section>
+
+<!-- Location & Contact Section - Modern & Clean -->
+<section class="location-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">VISIT & CONNECT</span>
+      <h2 class="section-title"> Find & Contact Us</h2>
+      <p class="section-subtitle">We'd love to serve you. Come visit or reach out anytime.</p>
+    </div>
+    
+    <div class="location-wrapper">
+      <!-- Google Map -->
+      <div class="map-container">
+        <div class="map-card">
+          <iframe 
+            class="google-map"
+            loading="lazy" 
+            allowfullscreen 
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a316bb6b4c5%3A0xc89e2a0df8f2b1c7!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1612345678901!5m2!1sen!2sus">
+          </iframe>
+          <div class="map-overlay-info">
+            <span> Main Location</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contact Information -->
+      <div class="contact-info-wrapper">
+        <div class="info-card">
+          <div class="info-header">
+            <span class="info-icon"></span>
+            <h3>Our Address</h3>
+          </div>
+          <p class="address-text">Thong Piny, Juba<br>South Sudan</p>
+          <a href="https://maps.google.com/?q=Thong+Piny+Juba+South+Sudan" target="_blank" class="direction-link">
+             Get Directions →
+          </a>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-header">
+            <span class="info-icon"></span>
+            <h3>Opening Hours</h3>
+          </div>
+          <ul class="hours-list">
+            <li><span>Monday - Thursday:</span> <strong>11:00 AM - 10:00 PM</strong></li>
+            <li><span>Friday - Saturday:</span> <strong>11:00 AM - 11:30 PM</strong></li>
+            <li><span>Sunday:</span> <strong>12:00 PM - 9:00 PM</strong></li>
+          </ul>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-header">
+            <span class="info-icon"></span>
+            <h3>Contact Info</h3>
+          </div>
+          <div class="contact-buttons-group">
+            <a href="tel:+211921515112" class="contact-btn call-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.574 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call Us Now
+            </a>
+            <a href="#" id="contactWhatsBtn" class="contact-btn whatsapp-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 1.5c4.62 0 8.41 3.79 8.41 8.41s-3.79 8.41-8.41 8.41c-1.52 0-2.99-.41-4.28-1.18l-.31-.18-3.16.84.84-3.13-.2-.33a7.92 7.92 0 0 1-1.2-4.22c0-4.62 3.79-8.41 8.41-8.41z"/>
+              </svg>
+              WhatsApp Chat
+            </a>
+          </div>
+        </div>
+        
+        <!-- Social Media Links (optional) -->
+        <div class="info-card social-card">
+          <div class="info-header">
+            <span class="info-icon"></span>
+            <h3>Follow Us</h3>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-icon">Instagram</a>
+            <a href="#" class="social-icon">Facebook</a>
+            <a href="#" class="social-icon">TikTok</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<!-- footer.html -->
+<!-- Footer Section - Modern & Professional -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <!-- Brand Column -->
+      <div class="footer-column">
+        <div class="footer-logo">
+          <span class="logo-icon"></span>
+          <span class="logo-text">ROADHOUSE LOUNGE & GRILL</span>
+        </div>
+        <p class="footer-description">
+          Serving authentic flavors with passion and love. 
+          Your favorite spot for delicious meals, warm ambience, and unforgettable experiences.
+        </p>
+        <div class="footer-tagline">
+          crave • order • enjoy
+        </div>
+      </div>
+      
+      <!-- Quick Links Column -->
+      <div class="footer-column">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#bestsellers">Bestsellers</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      
+      <!-- Contact Info Column -->
+      <div class="footer-column">
+        <h4 class="footer-heading">Contact Us</h4>
+        <ul class="footer-contact">
+          <li>
+            <span class="contact-icon"></span>
+            <span>Thong Piny, Juba, South Sudan</span>
+          </li>
+          <li>
+            <span class="contact-icon"></span>
+            <span><a href="tel:+211921515112">+211 921 515 112</a></span>
+          </li>
+          <li>
+            <span class="contact-icon"></span>
+            <span><a href="mailto:hello@roadhousegrill.com">hello@roadhouselounge.com</a></span>
+          </li>
+          <li>
+            <span class="contact-icon"></span>
+            <span>Mon-Thu: 11AM-10PM | Fri-Sun: 11AM-11PM</span>
+          </li>
+        </ul>
+      </div>
+      
+      <!-- Social & Newsletter Column -->
+      <div class="footer-column">
+        <h4 class="footer-heading">Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.99 4.99 0 0 1-3.27-1.1 5 5 0 0 1-1.78-2.24 5 5 0 0 1-.14-1.35h-3.7v12.47a3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3c.3 0 .59.05.86.14V9.24a6.67 6.67 0 0 0-6 6.64 6.67 6.67 0 0 0 6.67 6.67 6.67 6.67 0 0 0 6.66-6.67V8.28a7.6 7.6 0 0 0 3.86 1.02V5.69h-.04z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.5 1.34 5.02L2.04 22l5.28-1.39c1.47.85 3.13 1.3 4.82 1.3 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/>
+            </svg>
+          </a>
+        </div>
+        
+        <div class="newsletter">
+          <h4 class="footer-heading">Get Special Offers</h4>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email address" id="newsletterEmail">
+            <button class="newsletter-btn" id="newsletterSubscribe">→</button>
+          </div>
+          <p class="newsletter-note">Get 10% off on your first order!</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <div class="copyright">
+        © 2026 ROADHOUSE LOUNGE & GRILL — crave, order, enjoy. Built for speed & taste.
+      </div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <span class="separator">|</span>
+        <a href="#">Terms of Service</a>
+        <span class="separator">|</span>
+        <a href="#">Careers</a>
+        <p>BUILT BY BARON CREATIVE AGENCY</p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
